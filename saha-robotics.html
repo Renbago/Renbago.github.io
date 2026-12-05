@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Mehmet Baha Dursun's localization, mapping, obstacle detection, and ROS training work at Saha Robotik.">
+    <meta name="description" content="Mehmet Baha Dursun's localization, mapping, LiDAR-based obstacle detection and tracking, and ROS training work at Saha Robotik.">
     <title>Saha Robotik - Mehmet Baha Dursun</title>
     <link rel="stylesheet" href="assets/css/portfolio.css">
   </head>
@@ -13,8 +13,8 @@
 
       <header class="project-hero">
         <h1>Saha Robotik</h1>
-        <p class="people"><strong>Robotics Engineer</strong> · Localization Lead</p>
-        <p class="venue">October 2023 - Present</p>
+        <p class="people"><strong>Senior Robotics Engineer</strong> · Localization Team Lead</p>
+        <p class="venue">2023 - Present</p>
         <p class="resource-links">
           <a href="https://github.com/saha-robotics/" target="_blank" rel="noreferrer">GitHub</a><span>•</span>
           <a href="https://saharobotik.com/en" target="_blank" rel="noreferrer">Website</a><span>•</span>
@@ -32,21 +32,17 @@
         <section>
           <h2>Work at Saha Robotik</h2>
           <p>
-            Saha Robotik is a technology company developing autonomous waiter, cargo,
-            and guide robots. I built much of the core localization and mapping
-            architecture, along with the dynamic and static obstacle-detection algorithm,
-            behind robots that operate continuously in commercial environments. Since
-            relocating to Denmark I have been working remotely: I still lead the 2D/3D
-            localization work, now in a more supervisory role as the stack has matured,
-            while focusing mainly on building the company's next robot-learning stack
-            around OpenArm and vision-language-action policies.
+            I joined Saha Robotik as a junior localization engineer when its fleet had
+            20+ robots. I now lead localization and LiDAR perception for 500+ active
+            waiter, cargo, and guide robots, from algorithm development to field
+            testing and deployment. I work remotely from Denmark
+            and also lead our <a href="openarm-restaurant-manipulation.html">bimanual
+            table-clearing project</a>.
           </p>
           <ul>
             <li>Designed and built much of the core localization and mapping architecture and algorithms used across the production robots.</li>
-            <li>Helped develop the robot-control stack now used by more than 400 robots operating 24/7; further implementation details are confidential.</li>
-            <li>Developed 2D LiDAR obstacle detection for dynamic and static objects, including trajectory estimation.</li>
+            <li>Developed LiDAR-based obstacle detection and tracking using 2D scans to detect static obstacles and estimate the trajectories of moving ones.</li>
             <li>Led the Istanbul Airport guide-robot project end to end: planning, mapping, localization, field testing, and deployment.</li>
-            <li>Still lead the 2D/3D localization work, now in a more supervisory role as the stack has matured.</li>
             <li>Currently focused on OpenArm-based mobile manipulation, robot data collection, and VLA policies, building the company's robot-learning infrastructure.</li>
             <li>Work with ROS 2, C++, and Python across the production robot software.</li>
           </ul>
@@ -63,9 +59,9 @@
           </p>
           <p>
             The project had been planned since 2019. After I joined Saha Robotik in
-            October 2023, I took responsibility for bringing it into operation in 2024.
+            2023, I took responsibility for bringing it into operation in 2024.
             Over a four-month period, I planned the rollout, created and validated the
-            137,221 m² airport map, prepared the localization system, organized the full
+            137,221 m² airport map, prepared the 3D localization system, organized the full
             field-test sequence, integrated the deployment workflow, and commissioned
             the first robot. The deployed robot operates 24/7 and travels at least 25 km
             per day.

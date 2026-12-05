@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mehmet Baha Dursun - Resume</title>
+    <title>Mehmet Baha Dursun - CV</title>
     <style>
       :root { color-scheme: light; }
       * { box-sizing: border-box; }
-      @page { size: A4; margin: 11mm 14mm; }
+      @page { size: A4; margin: 15mm 16mm; }
       html, body { background: #ffffff; }
       body {
         font-family: "Arial", "Helvetica", "Liberation Sans", sans-serif;
         color: #1a1a1a;
-        font-size: 10.3pt;
-        line-height: 1.35;
+        font-size: 10.7pt;
+        line-height: 1.32;
         margin: 0;
         max-width: 200mm;
       }
-      a { color: #1155cc; text-decoration: none; word-break: break-word; }
+      a { color: #1155cc; text-decoration: none; overflow-wrap: break-word; }
       h1 {
         font-size: 22pt;
         font-weight: 700;
@@ -30,174 +30,167 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.5pt;
-        margin: 12pt 0 4pt;
+        margin: 11pt 0 3pt;
         padding-bottom: 3pt;
         border-bottom: 1px solid #cfcfcf;
       }
-      .entry { margin: 7pt 0 0; }
+      .entry { margin: 9pt 0 0; }
       .entry-title { font-weight: 700; }
+      h3 { font-size: 11.1pt; margin: 0; }
+      .identity .contact span + span, .job-date { margin-left: 12pt; }
+      .role-line { margin: 0; }
+      .job-date { font-weight: normal; white-space: nowrap; color: #333; }
+      .entry ul, ul.tech { list-style: none; padding-left: 0; }
+      .entry li, .tech li { padding-left: 11pt; text-indent: -11pt; }
+      .entry li::before, .tech li::before { content: "•  "; }
+      .refs .ref .sub { line-height: 1.24; }
       .entry-meta { font-weight: 400; color: #333; }
+      .note { color: #333; font-style: italic; }
       ul { margin: 3pt 0 0; padding-left: 16pt; }
-      li { margin: 1.5pt 0; }
+      li { margin: 2pt 0; }
       p { margin: 4pt 0 0; }
-      .tech { color: #333; }
-      .refs .ref { margin-top: 3pt; }
-      .refs .ref > div { display: inline; }
+      .nw { white-space: nowrap; }
+      .refs .ref { margin: 6pt 0; break-inside: avoid; }
+      .refs .ref .sub a { white-space: nowrap; }
       .refs .ref .sub { color: #333; font-size: 9.5pt; }
-      .refs .ref .sub::before { content: " | "; }
+
       .lk { font-size: 9pt; color: #666; }
       .lk a { color: #1155cc; }
       h2 { break-after: avoid; }
-      .refs { break-inside: avoid; }
+      .folio { display: none; }
+      @media print {
+        .page-two { break-before: page; }
+        .folio { display: block; font-size: 8.5pt; color: #555; text-align: right; line-height: 1; }
+        .page-two h2 { margin-top: 1pt; }
+      }
+      @media screen { body { margin: 24px auto; padding: 0 16px; } }
       .entry { break-inside: avoid; }
     </style>
   </head>
   <body>
-    <header>
-      <h1>MEHMET BAHA DURSUN</h1>
+    <div class="identity">
+      <h1>Mehmet Baha Dursun</h1>
       <p class="contact">
-        Robotics Engineer &nbsp;|&nbsp; baha.dursun123@gmail.com &nbsp;|&nbsp; Odense, Denmark
-        &nbsp;|&nbsp; D-type visa, Work permit 90 hours
+        <span>Senior Robotics Engineer</span> <span>baha.dursun123@gmail.com</span> <span>Odense, DK</span>
       </p>
       <p class="contact">
-        Portfolio: <a href="https://renbago.github.io/MehmetBahaDursun/">renbago.github.io/MehmetBahaDursun</a>
+        <a href="https://renbago.github.io/MehmetBahaDursun/">renbago.github.io/MehmetBahaDursun</a>
         &nbsp;|&nbsp;
-        GitHub: <a href="https://github.com/Renbago/">github.com/Renbago</a>
+        <a href="https://github.com/Renbago/">github.com/Renbago</a>
         &nbsp;|&nbsp;
-        LinkedIn: <a href="https://www.linkedin.com/in/mehmet-baha-dursun/">linkedin.com/in/mehmet-baha-dursun</a>
+        <a href="https://www.linkedin.com/in/mehmet-baha-dursun/">linkedin.com/in/mehmet-baha-dursun</a>
       </p>
-    </header>
+    </div>
 
     <section>
-      <h2>Professional Summary</h2>
-      <p>
-        Robotics engineer whose localization and obstacle-detection systems run on 400+ deployed service
-        robots, now moving into robot learning and manipulation. I built the core 2D/3D localization stack
-        at Saha Robotik and now lead the company's robot-learning work (LeRobot and vision-language-action
-        policies), working remotely from Denmark. MSc student in Advanced Robotics at the University of
-        Southern Denmark, where I built a diffusion-policy pipeline on the physical da Vinci Research Kit
-        as a part-time student research assistant. Experienced in ROS 2/ROS, imitation learning, and team
-        leadership.
-      </p>
+      <h2>Summary</h2>
+      <p>Robotics engineer with 3+ years in industry and 5+ years working with the Robot Operating System (ROS). Leads localization and LiDAR perception for 500+ active service robots at Saha Robotik. Develops vision-language-action policies for bimanual mobile manipulation at Saha and as an MSc student at the University of Southern Denmark on a full-tuition scholarship.</p>
     </section>
 
     <section>
-      <h2>Professional Experience</h2>
-
+      <h2>Experience</h2>
       <div class="entry">
-        <div class="entry-title">Robotics Engineer <span class="entry-meta">| Saha Robotik, Istanbul, Turkey | November 2023 - Present</span></div>
+        <h3>Senior Robotics Engineer and Localization Team Lead</h3>
+        <div class="role-line"><strong>Saha Robotik</strong> <span class="job-date">2023 – Present</span></div>
         <ul>
-          <li>Designed and built the core localization and mapping architecture for 400+ autonomous waiter/cargo robots operating 24/7 in commercial environments.</li>
-          <li>Managed complete project lifecycle for Turkey's first 24/7 autonomous airport guide robot at Istanbul Airport, covering 137,221 m&sup2; with 25 km minimum daily travel. <span class="lk">(<a href="https://renbago.github.io/MehmetBahaDursun/assets/media/saha-istanbul-airport.mp4">video</a>, <a href="https://renbago.github.io/MehmetBahaDursun/saha-robotics.html">project page</a>)</span></li>
-          <li>Since relocating to Denmark, work remotely: still lead the 2D/3D localization work, now in a more supervisory role as the stack has matured, and lead the company's new bimanual mobile-manipulation project for restaurant table clearing (OpenArm hardware, teleoperation, data collection, vision-language-action / LeRobot policies), toward a planned Eurostars collaboration between SDU and Saha. <span class="lk">(<a href="https://renbago.github.io/MehmetBahaDursun/openarm-restaurant-manipulation.html">project page</a>)</span></li>
-          <li>Built the dynamic and static obstacle-detection algorithm alongside the localization stack.</li>
-          <li>Led Saha's ROS training program for university students in Azerbaijan (February - April 2025): one month of remote teaching, then on-site practical sessions and evaluation of the students' final projects. <span class="lk">(<a href="https://www.linkedin.com/feed/update/urn:li:activity:7315382416527822851/">program post</a>, <a href="https://renbago.github.io/MehmetBahaDursun/saha-robotics.html#azerbaijan">project page</a>)</span></li>
-          <li>Technologies: ROS 2, C/C++, Python, SLAM, 2D/3D Localization, Obstacle Detection.</li>
+          <li>Joined as a junior localization engineer when Saha operated 20+ robots. Now lead localization and LiDAR perception for 500+ active waiter, cargo and guide robots, from algorithm development through field testing and deployment. Based in Istanbul initially and working remotely from Denmark since 2025.</li>
+          <li>Designed and built the fleet’s C++ stack for 2D and 3D LiDAR localization and mapping. Developed LiDAR-based obstacle detection and tracking so the robots can detect stationary obstacles and estimate the trajectories of moving ones.</li>
+          <li>Lead Saha’s bimanual table-clearing project. Built the OpenArm teleoperation and LeRobot data pipeline and now train vision-language-action policies on demonstrations of restaurant tasks. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/openarm-restaurant-manipulation.html">Project page</a></span></li>
+          <li>Led the four-month deployment of a passenger guide robot at Istanbul Airport in 2024. Planned the rollout, created and validated the 137,221 m² terminal map, integrated 3D localization, led on-site testing and commissioned the first robot. It operates 24/7 and travels at least 25 km a day guiding passengers to their gates. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/saha-robotics.html">Airport map</a> · <a href="https://renbago.github.io/MehmetBahaDursun/assets/media/saha-istanbul-airport.mp4">Deployment video</a></span></li>
+          <li>Led Saha’s ROS training program for university students in Azerbaijan. Taught the first month remotely, then ran practical sessions on site and evaluated the students’ final projects.</li>
         </ul>
       </div>
 
       <div class="entry">
-        <div class="entry-title">Student Research Assistant (Part-Time) <span class="entry-meta">| University of Southern Denmark (SDU), dVRK Surgical Robotics | October 2025 - May 2026</span></div>
+        <h3>Student Researcher in Surgical Robot Learning</h3>
+        <div class="role-line"><strong>University of Southern Denmark</strong> <span class="job-date">October 2025 – May 2026</span> <span class="job-date">Part-time</span></div>
         <ul>
-          <li>Built the full learning-based control pipeline for a bimanual suturing task on the physical da Vinci Research Kit (dVRK), end to end: synchronized data collection, LeRobot dataset conversion, diffusion-policy training, ROS 1 deployment, and closed-loop evaluation on the real robot. <span class="lk">(<a href="https://renbago.github.io/MehmetBahaDursun/dvrk-diffusion-policy.html">project page</a>, <a href="https://renbago.github.io/MehmetBahaDursun/assets/media/dvrk-diffusion-policy-full.mp4">result video</a>)</span></li>
-          <li>Diagnosed a vision-encoder failure with representation probes (decoder feature-inversion adapted from LeWorldModel, Yann LeCun et al.) and improved policy behavior by moving from a ResNet to a fine-tuned DINOv2 encoder with state-dropout.</li>
-          <li>Bridged the gap between simulated/theoretical models and real-world execution on a surgical robotics platform.</li>
-          <li>Supervised by Associate Professor I&ntilde;igo Iturrate. <span class="lk">(<a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/">profile</a>, <a href="https://renbago.github.io/MehmetBahaDursun/assets/files/mehmet-baha-dursun-recommendation-letter.pdf">recommendation letter</a>)</span></li>
-          <li>Technologies: dVRK, ROS 1, PyTorch, Diffusion Policy, DINOv2, Python, C++.</li>
+          <li>Independently built a diffusion-policy system for bimanual needle handling on the physical da Vinci Research Kit (dVRK). Set up the robot and endoscope, synchronized images with both arms’ movements, and built the software for data collection, training and deployment in ROS 1. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/dvrk-diffusion-policy.html">Project</a> · <a href="https://renbago.github.io/MehmetBahaDursun/assets/media/dvrk-diffusion-policy-full.mp4">Video</a></span></li>
+          <li>Tested the policy on the robot and built visual diagnostics to investigate missed grasps. When the needle moved, the arm often returned to its earlier grasp position. Comparing encoder features showed that DINOv2 retained the needle’s location across frames more reliably than ResNet34.</li>
+          <li>Documented the encoder experiments and physical tests in a technical report in May 2026 (not peer-reviewed). A manuscript based on this work is in preparation. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/assets/files/dvrk-vision-encoders-report.pdf">Report PDF</a></span></li>
         </ul>
+        <p class="note">Supervised by Iñigo Iturrate, with day-to-day guidance from Wilbert Peter Empleo.</p>
       </div>
 
       <div class="entry">
-        <div class="entry-title">Student Researcher (Part-Time) <span class="entry-meta">| University of Southern Denmark (SDU), Surgical Teleoperation | June 2026 - October 2026</span></div>
+        <h3>Student Researcher in Surgical Teleoperation</h3>
+        <div class="role-line"><strong>University of Southern Denmark</strong> <span class="job-date">June 2026 – October 2026</span> <span class="job-date">Part-time</span></div>
         <ul>
-          <li>Laid the foundation for teleoperating the lab's UR5 cell, which carries a da Vinci surgical instrument, from a GELLO leader arm: leader firmware and calibration, one-to-one RViz/URSim synchronization, and clutched Cartesian control through the lab's existing IK, UR RTDE and instrument (EUA) controllers. <span class="lk">(<a href="https://renbago.github.io/MehmetBahaDursun/assets/media/sdu-gello-teleoperation.mp4">video</a>)</span></li>
-          <li>Added a safety layer (speed and lag limits, runaway rejection, disengagement on stale feedback or a lost pedal), validated in URSim and a hardware dry run (instrument following the leader, UR arm idle), and handed over to the lab after a short engagement.</li>
-          <li>Technologies: ROS 2, Python, Docker, UR RTDE, DYNAMIXEL.</li>
+          <li>Built a teleoperation system for the lab’s UR5 cell and da Vinci surgical instrument. Calibrated the GELLO leader arm, synchronized its movements with RViz and URSim, and implemented clutched Cartesian control through the lab’s UR RTDE and instrument controllers.</li>
+          <li>Validated the control mapping in simulation, tested the physical instrument’s response to the leader arm, and handed the integrated system over to the lab. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/assets/media/sdu-gello-teleoperation.mp4">Teleoperation video</a></span></li>
         </ul>
       </div>
     </section>
 
-    <section>
-      <h2>Technical Skills</h2>
-      <p class="tech">
-        <strong>Programming:</strong> C/C++, Python, MATLAB &nbsp;|&nbsp;
-        <strong>Robotics:</strong> ROS 2, ROS, SLAM, Localization, Sensor Fusion, Control Systems, Path Planning, Motion Planning &nbsp;|&nbsp;
-        <strong>Computer Vision:</strong> OpenCV, YOLO, Object Detection &nbsp;|&nbsp;
-        <strong>Robot Learning:</strong> PyTorch, Diffusion Policy, Imitation Learning &nbsp;|&nbsp;
-        <strong>Tools:</strong> GitHub, Git, Linux, Docker &nbsp;|&nbsp;
-        <strong>Soft Skills:</strong> Team Leadership, Project Management
-      </p>
-    </section>
-
-    <section>
+    <section class="page-two">
+      <div class="folio" aria-label="Page 2 of 2">2 / 2</div>
       <h2>Education</h2>
       <div class="entry">
-        <div class="entry-title">MSc in Engineering, Robot Systems (Advanced Robotics Technology) <span class="entry-meta">| University of Southern Denmark, Odense | August 2025 - June 2027 (expected)</span></div>
-        <ul>
-          <li>Full scholarship recipient.</li>
-          <li>Thesis (with Saha Robotik): Language-Conditioned Mobile Manipulation for Restaurant Table Clearing: Adapting Vision-Language-Action Models to a Bimanual Mobile Service Robot.</li>
-        </ul>
+        <h3>Master of Science in Engineering, Robot Systems (Advanced Robotics Technology)</h3>
+        <div class="role-line"><strong>University of Southern Denmark</strong> <span class="job-date">September 2025 – June 2027 (expected)</span></div>
+        <p><a href="https://renbago.github.io/MehmetBahaDursun/old_version/assets/images/ScholarshipProof.png">Full-tuition scholarship</a> awarded by the University of Southern Denmark. Thesis with Saha Robotik on language-conditioned bimanual mobile manipulation for restaurant table clearing.</p>
       </div>
       <div class="entry">
-        <div class="entry-title">Bachelor of Science in Mechatronics Engineering <span class="entry-meta">| Kocaeli University, Turkey | August 2019 - October 2024</span></div>
-        <ul>
-          <li>GPA: 3.19 / 4.00 (Honor Student).</li>
-        </ul>
+        <h3>Bachelor of Science in Mechatronics Engineering</h3>
+        <div class="role-line"><strong>Kocaeli University</strong> <span class="job-date">2019 – 2024</span></div>
+        <p>Honor student. GPA 3.19/4.00</p>
       </div>
     </section>
 
     <section>
-      <h2>Certifications</h2>
-      <p>IELTS Overall Band Score: 6.5 (Listening: 7.5, Reading: 7.0, Writing: 5.5, Speaking: 5.5).</p>
+      <h2>Leadership and Volunteering</h2>
+      <div class="entry">
+        <h3>Team Captain and Mentor</h3>
+        <div class="role-line"><strong>KOU-Mekatronom Autonomous Vehicle Team, Kocaeli University</strong></div>
+        <div class="entry-meta">Joined November 2021. Captain 2022–2024. Mentor since 2024.</div>
+        <ul>
+          <li>Captained a 20-member team and built the autonomy stack for its competition vehicle. Fused visual odometry, wheel encoders and IMUs for localization, implemented graph-based route planning, and tuned a model predictive controller in simulation and on the track.</li>
+          <li>Led a five-person squad to the 2024 Bosch Future Mobility Challenge final. KOU-Mekatronom was the only Turkish finalist among the top 24 of 160 teams. At Teknofest Robotaxi, the team rose from 19th in 2022 to 6th in 2023.</li>
+          <li>Published the driving software and team videos for incoming students and continue to mentor the team. <span class="lk"><a href="https://github.com/Renbago/autonomus_vehicle">Code</a> · <a href="https://www.youtube.com/watch?v=WsCecAzwwFc">Video</a> · <a href="https://renbago.github.io/MehmetBahaDursun/kou-mekatronom.html">Project</a></span></li>
+        </ul>
+      </div>
+      <div class="entry">
+        <h3>Volunteer Teacher</h3>
+        <div class="role-line"><strong>Bambu Voluntary Teaching Platform</strong> <span class="job-date">January 2021 – August 2021</span></div>
+        <p>Tutored middle- and high-school students in STEM subjects during the pandemic.</p>
+      </div>
     </section>
 
     <section>
-      <h2>Volunteer Experience</h2>
-      <div class="entry">
-        <div class="entry-title">Team Lead &rarr; Mentor <span class="entry-meta">| KOU-Mekatronom Autonomous Vehicle Team, Kocaeli University | November 2021 - Present</span></div>
-        <ul>
-          <li>Led a 20-member student team developing autonomous vehicle systems for international competitions.</li>
-          <li>Selected and led a five-person squad to the Bosch Future Mobility Challenge on-site final, the only Turkish finalist (Top 24 of 160 global teams). <span class="lk">(<a href="https://renbago.github.io/MehmetBahaDursun/kou-mekatronom.html">project page</a>, <a href="https://github.com/Renbago/autonomus_vehicle">code</a>, <a href="https://www.youtube.com/watch?v=WsCecAzwwFc">video</a>)</span></li>
-          <li>Placed 6th at Teknofest Robotaxi 2023, up from 19th in 2022.</li>
-          <li>Managed project planning, resource allocation, and technical development for the autonomous-driving stack.</li>
-          <li>Open-sourced project code and tutorials to support future cohorts.</li>
-          <li>Led the team through 2024 and continue to mentor since then; as of 2026 still a mentor, with limited time on critical points.</li>
-          <li>Technologies: C++, Python, MATLAB, OpenCV, YOLO, ROS, Computer Vision, Path Planning.</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="entry-title">Volunteer Teacher <span class="entry-meta">| Bambu Voluntary Teaching Platform | January 2021 - August 2021</span></div>
-        <ul>
-          <li>Provided STEM tutoring for middle- and high-school students during the COVID-19 pandemic.</li>
-        </ul>
-      </div>
+      <h2>Skills</h2>
+      <ul class="tech">
+        <li>Programming and tools — C++, Python, MATLAB, Linux, Git, Docker</li>
+        <li>Robotics — ROS 1 and ROS 2, LiDAR SLAM, sensor fusion, motion planning, model predictive control</li>
+        <li>Robot learning and perception — PyTorch, LeRobot, OpenCV, diffusion policies, vision-language-action models, bimanual teleoperation</li>
+      </ul>
     </section>
 
     <section class="refs">
       <h2>References</h2>
       <div class="ref">
+        <div class="entry-title">Associate Professor I&ntilde;igo Iturrate <span class="entry-meta">| University of Southern Denmark · dVRK research supervisor</span></div>
+        <div class="sub">Email: inju@mmmi.sdu.dk &nbsp;|&nbsp; <a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/">Profile</a> &nbsp;|&nbsp; <a href="https://renbago.github.io/MehmetBahaDursun/assets/files/mehmet-baha-dursun-recommendation-letter.pdf">Recommendation letter</a></div>
+      </div>
+      <div class="ref">
+        <div class="entry-title">Wilbert Peter Empleo <span class="entry-meta">| PhD Researcher, University of Southern Denmark · day-to-day dVRK supervisor</span></div>
+        <div class="sub"><a href="https://portal.findresearcher.sdu.dk/en/persons/wilb/">Profile</a></div>
+      </div>
+      <div class="ref">
+        <div class="entry-title">O&#287;uzhan K&ouml;se <span class="entry-meta">| Chief Technology Officer, Saha Robotik</span></div>
+      </div>
+      <div class="ref">
+        <div class="entry-title">Assistant Professor Suat Karakaya <span class="entry-meta">| Kocaeli University</span></div>
+        <div class="sub">Email: suat.karakaya@kocaeli.edu.tr &nbsp;|&nbsp; <a href="https://renbago.github.io/MehmetBahaDursun/assets/files/recommendation-letter-suat-karakaya.pdf">Recommendation letter</a></div>
+      </div>
+      <div class="ref">
         <div class="entry-title">Professor Metin Ayd&#305;n <span class="entry-meta">| Kocaeli University</span></div>
         <div class="sub">Email: metin.aydin@kocaeli.edu.tr</div>
       </div>
       <div class="ref">
-        <div class="entry-title">Asst. Prof. Suat Karakaya <span class="entry-meta">| Kocaeli University</span></div>
-        <div class="sub">Email: suat.karakaya@kocaeli.edu.tr &nbsp;|&nbsp; <a href="https://renbago.github.io/MehmetBahaDursun/assets/files/recommendation-letter-suat-karakaya.pdf">Recommendation letter</a></div>
-      </div>
-      <div class="ref">
         <div class="entry-title">Jacob Pilegaard <span class="entry-meta">| R&amp;D Software Manager, Universal Robots</span></div>
-        <div class="sub">[Contact information to be provided upon request]</div>
-      </div>
-      <div class="ref">
-        <div class="entry-title">Assoc. Prof. I&ntilde;igo Iturrate <span class="entry-meta">| SDU (dVRK supervisor)</span></div>
-        <div class="sub">Email: inju@mmmi.sdu.dk &nbsp;|&nbsp; <a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/">Profile</a> &nbsp;|&nbsp; <a href="https://renbago.github.io/MehmetBahaDursun/assets/files/mehmet-baha-dursun-recommendation-letter.pdf">Recommendation letter</a></div>
-      </div>
-      <div class="ref">
-        <div class="entry-title">O&#287;uzhan K&ouml;se <span class="entry-meta">| CTO, Saha Robotik</span></div>
-        <div class="sub">Contact details available upon request</div>
       </div>
       <div class="ref">
         <div class="entry-title">Murat Ayranc&#305; <span class="entry-meta">| Founder &amp; CEO, Saha Robotik</span></div>
-        <div class="sub">Contact details available upon request</div>
       </div>
     </section>
   </body>
