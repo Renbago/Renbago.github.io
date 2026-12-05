@@ -34,84 +34,25 @@
 
       <div class="project-content">
         <section>
-          <h2>Preparing the SDU and Saha collaboration</h2>
+          <h2>Research and project leadership</h2>
           <p>
-            In parallel, I am preparing the collaboration between Saha Robotik and SDU
-            Robotics and helping shape the Eurostars proposal around this project.
-            My MSc thesis studies how to adapt vision-language-action policies to
-            restaurant table clearing on Saha’s bimanual mobile platform.
+            I lead Saha Robotik’s bimanual mobile manipulation project. My MSc thesis
+            at the University of Southern Denmark studies how a two-armed robot can
+            learn to clear restaurant tables from human demonstrations. The video shows
+            the physical research platform used for this work.
           </p>
           <p>
-            My academic supervisor,
-            <a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/" target="_blank" rel="noreferrer">Associate Professor Iñigo Iturrate</a>,
-            described this direction in the recommendation letter supporting my thesis
-            funding application: the letter records the SDU and Saha dialogue, the expected
-            European grant proposal, and my plan to build AI for mobile manipulators in
-            the restaurant industry.
-          </p>
-          <p class="resource-links">
-            <a href="assets/files/mehmet-baha-dursun-recommendation-letter.pdf" target="_blank">Read the Recommendation Letter</a><span>•</span>
-            <a href="https://www.eurekanetwork.org/programmes-and-calls/eurostars/" target="_blank" rel="noreferrer">Eurostars</a><span>•</span>
-            <a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/" target="_blank" rel="noreferrer">Supervisor Profile</a>
+            My academic supervisor is
+            <a href="https://portal.findresearcher.sdu.dk/en/persons/i%C3%B1igo-iturrate/" target="_blank" rel="noreferrer">Associate Professor Iñigo Iturrate</a>.
           </p>
         </section>
 
         <section>
-          <h2>What I am building</h2>
-          <p class="project-lede">
-            This is a new, early-stage project. The goal is a mobile, bimanual robot that
-            can move through a restaurant, stop at a table, and collect plates, glasses,
-            cutlery, and trays. Saha's existing mobile-robot stack will handle navigation
-            and positioning, while the manipulation system will learn the table work from
-            human demonstrations.
-          </p>
-          <p>
-            OpenArm was selected as the initial reference and prototyping platform so we
-            can move quickly through hardware bring-up, teleoperation, data collection,
-            and policy experiments. It is not the final product goal. As the project
-            matures, the plan is to design Saha's own bimanual arm system and transition
-            the learning pipeline to that hardware.
-          </p>
-          <p>
-            I take the work of Sunday Robotics and the Physical Intelligence lab as my
-            main benchmark for this direction. As the final target, I want to follow this
-            class of pipeline end to end and build a similar system for Saha's restaurant
-            and service-robot setting, using our own mobile base, OpenArm hardware, and
-            deployment experience.
-          </p>
-        </section>
-
-        <section>
-          <h2>Lead of the project</h2>
-          <p>
-            I have taken responsibility for the complete project pipeline at Saha
-            Robotik, including the research, planning, initial OpenArm setup,
-            teleoperation, data collection, model pipeline, evaluation plan, and future
-            integration with the company's mobile robots. I am leading both the
-            technical work and the overall direction of the project.
-          </p>
-          <p>
-            I am starting from the lessons of ALOHA and UMI and working toward a
-            scalable data and learning pipeline for the company. The longer-term plan
-            includes glove-based human demonstrations, following the UMI direction and
-            the kind of data pipeline shown by Sunday Robotics. My current experiments
-            use OpenArm demonstrations and the π0.5 policy to study how the robot
-            follows task instructions during bimanual manipulation.
-          </p>
-        </section>
-
-        <section>
-          <h2>The path I am following</h2>
+          <h2>Related research</h2>
           <div class="source-grid">
             <article class="source-card">
               <h3>ALOHA and Mobile ALOHA</h3>
-              <p>
-                ALOHA provides the practical starting point for low-cost bimanual
-                teleoperation and learning from demonstrations. Mobile ALOHA shows how
-                that idea extends to a mobile platform and whole-body tasks. I use these
-                projects as system-design references, while keeping Saha's existing
-                navigation stack responsible for the first mobile deployments.
-              </p>
+              <p>ALOHA and Mobile ALOHA study how robots can learn two-handed tasks from human demonstrations, including tasks that require the robot to move.</p>
               <p class="card-links">
                 <a href="https://tonyzhaozh.github.io/aloha/" target="_blank" rel="noreferrer">ALOHA</a> ·
                 <a href="https://mobile-aloha.github.io/" target="_blank" rel="noreferrer">Mobile ALOHA</a>
@@ -120,12 +61,7 @@
 
             <article class="source-card">
               <h3>UMI-style data collection</h3>
-              <p>
-                UMI is the reference for collecting portable, in-the-wild human
-                demonstrations before retargeting them to a robot. I use OpenArm
-                teleoperation for the current experiments. A wearable interface is a
-                possible next step for collecting demonstrations in restaurants.
-              </p>
+              <p>The Universal Manipulation Interface explores how demonstrations collected by hand can be transferred to a robot.</p>
               <p class="card-links">
                 <a href="https://umi-gripper.github.io/" target="_blank" rel="noreferrer">Project</a> ·
                 <a href="https://github.com/real-stanford/universal_manipulation_interface" target="_blank" rel="noreferrer">Code</a>
@@ -133,28 +69,16 @@
             </article>
 
             <article class="source-card">
-              <h3>Sunday Robotics as a product reference</h3>
-              <p>
-                Sunday's Memo demonstrates the product experience I care about: clearing
-                tables, handling plates and delicate glasses, and learning from human
-                demonstrations collected away from the robot. For Saha, the target is a
-                restaurant-focused version of this task class, integrated with a
-                commercially deployed service-robot base.
-              </p>
+              <h3>Sunday Robotics</h3>
+              <p>Sunday Robotics’ Memo is an example of a robot designed to handle everyday objects in human environments.</p>
               <p class="card-links">
                 <a href="https://www.sunday.ai/" target="_blank" rel="noreferrer">Memo and its skills</a>
               </p>
             </article>
 
             <article class="source-card">
-              <h3>Starting with OpenArm, LeRobot, and pi0.5</h3>
-              <p>
-                OpenArm is the initial physical reference platform, chosen to accelerate
-                the first experiments rather than define the final product. LeRobot
-                supplies the dataset, robot, and policy interfaces, while the current VLA
-                path uses pi0.5 for language-conditioned action chunks. The same learning
-                pipeline is intended to move to Saha's own future bimanual hardware.
-              </p>
+              <h3>Open research platforms</h3>
+              <p>OpenArm is an open hardware platform for manipulation research. LeRobot and OpenPI provide public tools for studying robot learning policies.</p>
               <p class="card-links">
                 <a href="https://openarm.dev/" target="_blank" rel="noreferrer">OpenArm</a> ·
                 <a href="https://github.com/huggingface/lerobot" target="_blank" rel="noreferrer">LeRobot</a> ·
@@ -163,7 +87,6 @@
             </article>
           </div>
         </section>
-
       </div>
     </main>
   </body>

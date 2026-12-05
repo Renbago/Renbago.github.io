@@ -7,13 +7,13 @@
     <style>
       :root { color-scheme: light; }
       * { box-sizing: border-box; }
-      @page { size: A4; margin: 15mm 16mm; }
+      @page { size: A4; margin: 14mm; }
       html, body { background: #ffffff; }
       body {
         font-family: "Arial", "Helvetica", "Liberation Sans", sans-serif;
         color: #1a1a1a;
         font-size: 10.7pt;
-        line-height: 1.32;
+        line-height: 1.29;
         margin: 0;
         max-width: 200mm;
       }
@@ -59,8 +59,15 @@
       h2 { break-after: avoid; }
       .folio { display: none; }
       @media print {
+        @page:first { margin-top: 12mm; margin-bottom: 12mm; }
+        .entry { margin-top: 6pt; }
+        h2 { margin-top: 7pt; }
+        .education .entry { margin-top: 4pt; }
+        .entry li { margin: 1.5pt 0; }
+        .page-two, .page-two ~ section { font-size: 11pt; line-height: 1.34; }
+        .refs .ref { margin-top: 10pt; }
+        .folio { display: block; font-size: 8.5pt; text-align: right; }
         .page-two { break-before: page; }
-        .folio { display: block; font-size: 8.5pt; color: #555; text-align: right; line-height: 1; }
         .page-two h2 { margin-top: 1pt; }
       }
       @media screen { body { margin: 24px auto; padding: 0 16px; } }
@@ -84,7 +91,7 @@
 
     <section>
       <h2>Summary</h2>
-      <p>Robotics engineer with 3+ years in industry and 5+ years working with the Robot Operating System (ROS). Leads localization and LiDAR perception for 500+ active service robots at Saha Robotik. Develops vision-language-action policies for bimanual mobile manipulation at Saha and as an MSc student at the University of Southern Denmark on a full-tuition scholarship.</p>
+      <p>Senior robotics engineer with 3+ years in industry and 5+ years using ROS. Leads localization and LiDAR perception for 500+ active service robots at Saha Robotik. Studies vision-language-action policies for bimanual manipulation as an MSc student at the University of Southern Denmark on a full-tuition scholarship.</p>
     </section>
 
     <section>
@@ -94,9 +101,9 @@
         <div class="role-line"><strong>Saha Robotik</strong> <span class="job-date">2023 – Present</span></div>
         <ul>
           <li>Joined as a junior localization engineer when Saha operated 20+ robots. Now lead localization and LiDAR perception for 500+ active waiter, cargo and guide robots, from algorithm development through field testing and deployment. Based in Istanbul initially and working remotely from Denmark since 2025.</li>
-          <li>Designed and built the fleet’s C++ stack for 2D and 3D LiDAR localization and mapping. Developed LiDAR-based obstacle detection and tracking so the robots can detect stationary obstacles and estimate the trajectories of moving ones.</li>
-          <li>Lead Saha’s bimanual table-clearing project. Built the OpenArm teleoperation and LeRobot data pipeline and now train vision-language-action policies on demonstrations of restaurant tasks. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/openarm-restaurant-manipulation.html">Project page</a></span></li>
-          <li>Led the four-month deployment of a passenger guide robot at Istanbul Airport in 2024. Planned the rollout, created and validated the 137,221 m² terminal map, integrated 3D localization, led on-site testing and commissioned the first robot. It operates 24/7 and travels at least 25 km a day guiding passengers to their gates. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/saha-robotics.html">Airport map</a> · <a href="https://renbago.github.io/MehmetBahaDursun/assets/media/saha-istanbul-airport.mp4">Deployment video</a></span></li>
+          <li>Developed software for 2D and 3D LiDAR mapping, localization and sensor fusion. Calibrated multi-LiDAR systems and built obstacle detection and tracking software for indoor navigation.</li>
+          <li>Led the four-month deployment of a passenger guide robot at Istanbul Airport, from mapping the 137,221 m² terminal to field testing and commissioning. The robot operates 24/7 and travels at least 25 km a day guiding passengers to their gates. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/saha-robotics.html">Airport map</a> · <a href="https://renbago.github.io/MehmetBahaDursun/assets/media/saha-istanbul-airport.mp4">Deployment video</a></span></li>
+          <li>Lead Saha’s bimanual robot learning project for restaurant table clearing as part of an MSc thesis at the University of Southern Denmark. <span class="lk"><a href="https://renbago.github.io/MehmetBahaDursun/openarm-restaurant-manipulation.html">Project page</a></span></li>
           <li>Led Saha’s ROS training program for university students in Azerbaijan. Taught the first month remotely, then ran practical sessions on site and evaluated the students’ final projects.</li>
         </ul>
       </div>
@@ -122,13 +129,12 @@
       </div>
     </section>
 
-    <section class="page-two">
-      <div class="folio" aria-label="Page 2 of 2">2 / 2</div>
+    <section class="education">
       <h2>Education</h2>
       <div class="entry">
         <h3>Master of Science in Engineering, Robot Systems (Advanced Robotics Technology)</h3>
         <div class="role-line"><strong>University of Southern Denmark</strong> <span class="job-date">September 2025 – June 2027 (expected)</span></div>
-        <p><a href="https://renbago.github.io/MehmetBahaDursun/old_version/assets/images/ScholarshipProof.png">Full-tuition scholarship</a> awarded by the University of Southern Denmark. Thesis with Saha Robotik on language-conditioned bimanual mobile manipulation for restaurant table clearing.</p>
+        <p><a href="https://renbago.github.io/MehmetBahaDursun/old_version/assets/images/ScholarshipProof.png">Full-tuition scholarship awarded by the University of Southern Denmark.</a></p>
       </div>
       <div class="entry">
         <h3>Bachelor of Science in Mechatronics Engineering</h3>
@@ -137,14 +143,15 @@
       </div>
     </section>
 
-    <section>
+    <section class="page-two">
+      <div class="folio" aria-label="Page 2 of 2">2 / 2</div>
       <h2>Leadership and Volunteering</h2>
       <div class="entry">
         <h3>Team Captain and Mentor</h3>
         <div class="role-line"><strong>KOU-Mekatronom Autonomous Vehicle Team, Kocaeli University</strong></div>
         <div class="entry-meta">Joined November 2021. Captain 2022–2024. Mentor since 2024.</div>
         <ul>
-          <li>Captained a 20-member team and built the autonomy stack for its competition vehicle. Fused visual odometry, wheel encoders and IMUs for localization, implemented graph-based route planning, and tuned a model predictive controller in simulation and on the track.</li>
+          <li>Captained a 20-member team and built its competition vehicle’s autonomy stack. Fused ZED 2i stereo-camera odometry, wheel encoder data and two IMUs for localization. Integrated obstacle tracking with graph-based replanning and tuned a model predictive controller in simulation and on the track.</li>
           <li>Led a five-person squad to the 2024 Bosch Future Mobility Challenge final. KOU-Mekatronom was the only Turkish finalist among the top 24 of 160 teams. At Teknofest Robotaxi, the team rose from 19th in 2022 to 6th in 2023.</li>
           <li>Published the driving software and team videos for incoming students and continue to mentor the team. <span class="lk"><a href="https://github.com/Renbago/autonomus_vehicle">Code</a> · <a href="https://www.youtube.com/watch?v=WsCecAzwwFc">Video</a> · <a href="https://renbago.github.io/MehmetBahaDursun/kou-mekatronom.html">Project</a></span></li>
         </ul>
@@ -160,7 +167,7 @@
       <h2>Skills</h2>
       <ul class="tech">
         <li>Programming and tools — C++, Python, MATLAB, Linux, Git, Docker</li>
-        <li>Robotics — ROS 1 and ROS 2, LiDAR SLAM, sensor fusion, motion planning, model predictive control</li>
+        <li>Robotics — Robot Operating System (ROS 1 and ROS 2), LiDAR SLAM, sensor fusion and calibration, motion planning, model predictive control</li>
         <li>Robot learning and perception — PyTorch, LeRobot, OpenCV, diffusion policies, vision-language-action models, bimanual teleoperation</li>
       </ul>
     </section>
